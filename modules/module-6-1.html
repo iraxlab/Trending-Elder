@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 6.1 · AI Image Generation System · Trending Elder</title>
+<meta name="claude:search" content="Handoff website for Trending Elder, a faceless short-form video channel led by the character Alar Voss. It explains the character, the 26 system documents, a step-by-step guide to recreate the channel, copyable AI channel instructions and a list of what is still missing. Minimal black and white layout with numbered sections and character photo plates, like a brand book or operations manual.">
+<meta name="description" content="Two-track workflow, master prompts, quality checklists, fixes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" type="image/png" href="../assets/images/logo/favicon-48.png">
+<link rel="apple-touch-icon" href="../assets/images/logo/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="Trending Elder home">
+    <img class="logo-img" src="../assets/images/logo/trending-elder-logo-antique-on-black.svg" width="56" height="56" alt="Trending Elder logo">
+    <span class="brand-name">Trending Elder · Handoff</span>
+  </a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul><li><a href="../alar-voss.html">Alar Voss</a></li><li><a href="../rooms.html">The rooms</a></li><li><a href="../recreate.html">Recreate</a></li><li><a href="../instructions.html">Instructions</a></li><li><a href="../posts.html">Ready posts</a></li><li><a href="../system.html" aria-current="page">Modules</a></li><li><a href="../downloads.html">Downloads</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<div class="module">
+  <aside class="module-aside" aria-label="Module contents">
+    <p class="label">Module 6.1 · <span class="tag active">ACTIVE</span></p>
+    <p class="mnum">6.1</p>
+    <p class="title">AI Image Generation System</p>
+    <ul class="toc"><li><a href="#s01"><span class="n">01</span>System Overview</a></li><li><a href="#s02"><span class="n">02</span>Generation Workflow — Step By Step</a></li><li><a href="#s03"><span class="n">03</span>Master Character Prompt</a></li><li><a href="#s04"><span class="n">04</span>Prompt Construction Rules</a></li><li><a href="#s05"><span class="n">05</span>Text Overlay In Ai Images</a></li><li><a href="#s06"><span class="n">06</span>Quality Checklist — Before Passing To Post-Production</a></li><li><a href="#s07"><span class="n">07</span>Common Issues + Fixes</a></li><li><a href="#s08"><span class="n">08</span>Scope — What This Document Does Not Contain</a></li></ul>
+    <div class="btn-row">
+      <a class="btn" href="../docs/source/modules/6.1_AI_IMAGE_GENERATION_SYSTEM.pdf" download>Download PDF</a>
+      <a class="btn secondary" href="../system.html">All modules</a>
+    </div>
+  </aside>
+  <article class="module-main">
+    <p class="backlink"><a href="../system.html">← Back to All modules</a></p>
+    <p class="label kicker">MODULE 6.1 · PRODUCTION SYSTEM</p>
+    <h1>AI IMAGE GENERATION SYSTEM</h1>
+    <div class="module-intro"><p>Complete workflow for generating all character and environment images.</p><p>Version: 2026 · Status: ACTIVE · Tool: Nano Banana / Whisk (Google Gemini) References: Module 2.1 (character) · Module 3.2 (outfits) · Module 3.3 (environments)</p></div>
+    
+    
+    <section class="msec" id="s01">
+<p class="sec-num">SECTION 01</p>
+<h2>SYSTEM OVERVIEW</h2>
+<p>The production workflow uses a two-track generation system. Character images and environment images are generated separately, then composited together in post-production. The character is never generated inside the environment.</p>
+<div class="field"><p class="label">PRIMARY TOOL</p>
+<p><strong>Google Gemini Nano Banana (also referred to as Whisk). Natural language prompt style.</strong></p>
+</div>
+<div class="field"><p class="label">TWO TRACKS</p>
+<p>TRACK A — Character images (Alar Voss in outfit, green screen background)</p>
+<p>TRACK B — Environment images (rooms/scenes only, no character, for compositing)</p>
+</div>
+<div class="field"><p class="label">COMPOSITING STAGE</p>
+<p>Character (Track A) is placed into environment (Track B) during video editing. Character is always on camera, seated, with environment behind him as the scene plays.</p>
+</div>
+<div class="field"><p class="label">FORMAT REFERENCE</p>
+<p>Inspired by yangmunus Instagram format — character speaking while real-life photographic scenes composite behind him point by point.</p>
+</div>
+</section>
+<section class="msec" id="s02">
+<p class="sec-num">SECTION 02</p>
+<h2>GENERATION WORKFLOW — STEP BY STEP</h2>
+<p>Follow this exact sequence for every post.</p>
+<div class="msub"><h3>STEP 1 — SELECT POST</h3>
+<p>Identify the post number and pull its production blueprint from Module 7.1 or 7.2. Note: title, outfit reference, pose reference, 5 slide scene prompts.</p>
+</div>
+<div class="msub"><h3>STEP 2 — GENERATE BASE CHARACTER IMAGE</h3>
+<p>Use the Master Character Prompt from Module 2.1 with no outfit yet. Generate 2–3 variations. Select the best base image (face, beard, posture, ring placement).</p>
+</div>
+<div class="msub"><h3>STEP 3 — APPLY OUTFIT VIA REFERENCE UPLOAD</h3>
+<p>Upload the selected base character image. Add the specific outfit prompt from Module 3.2. Tool: reference image upload in Nano Banana/Whisk. The outfit is applied onto the existing character face and posture.</p>
+</div>
+<div class="msub"><h3>STEP 4 — GENERATE 5 ENVIRONMENT SCENES</h3>
+<p>For each of the 5 slides, select the matching environment from Module 3.3. Use the master prefix + specific environment prompt. Generate each scene WITHOUT the character. Output: 5 background images.</p>
+</div>
+<div class="msub"><h3>STEP 5 — QUALITY CHECK ALL OUTPUTS</h3>
+<p>Character check: beard present, long silver-white. Age: looks 72, not younger. Ring: right hand, ring finger only. Posture: open, not crossed. Environment check: no character present. One life signal only. Correct number of objects.</p>
+</div>
+<div class="msub"><h3>STEP 6 — EXPORT FOR COMPOSITING</h3>
+<p>Character image: export at full resolution, green screen intact. Environment images: export at full resolution. Pass both sets to video editing stage (Module 6.2).</p>
+</div>
+</section>
+<section class="msec" id="s03">
+<p class="sec-num">SECTION 03</p>
+<h2>MASTER CHARACTER PROMPT</h2>
+<p>This is the base prompt for every character generation. Copy it exactly. Outfit details from Module 3.2 are appended after this.</p>
+<div class="field">
+<div class="prompt"><div class="prompt-head"><p class="label">BASE CHARACTER PROMPT</p><button class="copy-btn" data-copy="p-6-1-46" type="button">Copy</button></div><pre id="p-6-1-46">Ultra-realistic full body portrait of a 72-year-old European man with long silver-white beard, calm grounded expression, slight warm smile, relaxed open posture, intelligent eyes, natural skin texture, high-end natural look, no tattoos, no exaggeration, 8K realism, soft studio lighting, signet ring visible on right hand ring finger, full body 85–90% of frame, no cropping at feet, slight right shift for text zone, green screen background perfectly even.</pre></div>
+</div>
+<div class="field">
+<div class="prompt"><div class="prompt-head"><p class="label">MASTER ENVIRONMENT PREFIX</p><button class="copy-btn" data-copy="p-6-1-49" type="button">Copy</button></div><pre id="p-6-1-49">Ultra-realistic interior, Restoration Hardware style, warm neutral tones, soft natural lighting, calm and intimate atmosphere, balanced composition, high-end materials (linen, oak wood, stone, leather), minimal but not empty, lived-in feeling, subtle shadows, gentle sun flare, cinematic depth of field, 8K realism, no people.</pre></div>
+</div>
+</section>
+<section class="msec" id="s04">
+<p class="sec-num">SECTION 04</p>
+<h2>PROMPT CONSTRUCTION RULES</h2>
+<div class="field">
+<div class="prompt"><div class="prompt-head"><p class="label">CHARACTER PROMPTS</p><button class="copy-btn" data-copy="p-6-1-56" type="button">Copy</button></div><pre id="p-6-1-56">Always write &quot;72-year-old&quot; explicitly — never &quot;older man&quot; or a range
+
+Always include &quot;long silver-white beard&quot; — this is non-negotiable
+
+Always include &quot;signet ring visible on right hand ring finger&quot;
+
+Always include &quot;green screen background perfectly even&quot; for character shots
+
+Always include &quot;full body 85–90% of frame, no cropping at feet&quot;
+
+Always include &quot;slight right shift for text zone&quot;
+
+Never write &quot;60-70 year old&quot; or any age range
+
+Never omit the beard description
+
+Never place the ring on the left hand
+
+Never generate character with an environment background — use green screen
+
+Never add aggressive or dominant expression descriptors</pre></div>
+</div>
+<div class="field">
+<div class="prompt"><div class="prompt-head"><p class="label">ENVIRONMENT PROMPTS</p><button class="copy-btn" data-copy="p-6-1-59" type="button">Copy</button></div><pre id="p-6-1-59">Always include &quot;no people&quot; at the end of every environment prompt
+
+Always specify exactly ONE life signal (candle / steam / fire / lamp)
+
+Keep objects to maximum 3 per scene (1 primary + 1–2 supporting)
+
+Always use the master prefix before the specific environment description
+
+Never include any person or character in environment prompts
+
+Never combine two life signals in one scene
+
+Never add more than 3 objects — restraint is the aesthetic
+
+Never use spiritual objects (crystals, incense sticks stacked, etc.)</pre></div>
+</div>
+</section>
+<section class="msec" id="s05">
+<p class="sec-num">SECTION 05</p>
+<h2>TEXT OVERLAY IN AI IMAGES</h2>
+<p>For outfit reference images and labeled environment images only. Not for final video slides.</p>
+<div class="field"><p class="label">TEXT PLACEMENT</p>
+<p><strong>Top-left upper band. Far above head line. Never touching head, shoulders, or clothing. Never overlapping subject.</strong></p>
+</div>
+<div class="field">
+<div class="prompt"><div class="prompt-head"><p class="label">TEXT FORMAT IN PROMPT</p><button class="copy-btn" data-copy="p-6-1-70" type="button">Copy</button></div><pre id="p-6-1-70">Minimal elegant text overlay placed clearly in the top-left upper band, far above the subject, never touching head or shoulders.
+
+Thin serif font, soft charcoal color, small size, high letter spacing, fully readable, no overlap, no shadow.</pre></div>
+</div>
+<div class="field"><p class="label">TEXT CONTENT</p>
+<p>For outfit images: &quot;LOOK [number] — [name]&quot;. For environment images: &quot;ENVIRONMENT [number] — [name]&quot;.</p>
+</div>
+</section>
+<section class="msec" id="s06">
+<p class="sec-num">SECTION 06</p>
+<h2>QUALITY CHECKLIST — BEFORE PASSING TO POST-PRODUCTION</h2>
+<p>Run through both checklists before any image is approved for use.</p>
+<div class="field"><p class="label">CHARACTER IMAGE CHECKLIST</p>
+<ul><li>Beard: long, silver-white, full — present and correct</li><li>Age: looks 72, not younger, not exaggerated</li><li>Ring: clearly visible on right hand, ring finger only</li><li>Posture: open, relaxed — no crossed arms, no tension</li><li>Expression: calm with slight warmth — no intense stare, no aggression</li><li>Frame: full body 85–90%, feet not cropped</li><li>Background: green screen even, no bleed</li><li>Text zone: clear space in top-left above head</li></ul>
+</div>
+<div class="field"><p class="label">ENVIRONMENT IMAGE CHECKLIST</p>
+<ul><li>No character or person visible anywhere in the frame</li><li>One life signal only — confirm which one, confirm no second</li><li>Object count: 3 or fewer total</li><li>Lighting: warm (2700–3200K range), soft, directional</li><li>Materials: linen, oak wood, stone, leather — no cheap surfaces</li><li>Mood: lived-in, not staged, not empty</li><li>No spiritual objects, no clutter, no random decorative items</li></ul>
+</div>
+</section>
+<section class="msec" id="s07">
+<p class="sec-num">SECTION 07</p>
+<h2>COMMON ISSUES + FIXES</h2>
+<p><strong>ISSUE: Character looks too young</strong></p>
+<p>FIX: Add &quot;deep natural skin texture, visible life experience in face&quot; to prompt. Increase age specificity: &quot;72-year-old, not younger.&quot;</p>
+<p><strong>ISSUE: Beard is too short or trimmed</strong></p>
+<p>FIX: Add &quot;long flowing silver-white beard, extends well below chin, full and substantial&quot; to prompt.</p>
+<p><strong>ISSUE: Ring on wrong hand or missing</strong></p>
+<p>FIX: Add &quot;RIGHT hand ring finger ONLY, signet ring clearly visible, not the left hand&quot; — use capitals for emphasis.</p>
+<p><strong>ISSUE: Character looks aggressive or intense</strong></p>
+<p>FIX: Add &quot;gentle expression, slight warm smile, calm authority, not stern, not intimidating&quot; to prompt.</p>
+<p><strong>ISSUE: Environment looks staged or fake</strong></p>
+<p>FIX: Reduce objects. Remove all but 1–2 items. Add &quot;lived-in, not showroom, real home feel.&quot;</p>
+<p><strong>ISSUE: Too many objects in environment</strong></p>
+<p>FIX: Rewrite prompt keeping only primary object + one supporting object. Delete all other items.</p>
+<p><strong>ISSUE: Life signals combining (e.g. candle + fire both visible)</strong></p>
+<p>FIX: Explicitly write &quot;only [chosen signal], no other fire or light sources visible.&quot;</p>
+<p><strong>ISSUE: Green screen has shadows or unevenness</strong></p>
+<p>FIX: Add &quot;perfectly even green screen background, uniform color, no shadows, studio quality.&quot;</p>
+<p><strong>ISSUE: Text overlay overlapping character</strong></p>
+<p>FIX: Add &quot;text placed in upper 10% of frame only, subject occupies lower 85-90%, no text touches subject.&quot;</p>
+</section>
+<section class="msec" id="s08">
+<p class="sec-num">SECTION 08</p>
+<h2>SCOPE — WHAT THIS DOCUMENT DOES NOT CONTAIN</h2>
+<ul class="mixed"><li class="no">Character physical profile → Module 2.1</li><li class="no">All 31 outfit prompts → Module 3.2</li><li class="no">All 30 environment prompts → Module 3.3</li><li class="no">Video editing and compositing workflow → Module 6.2</li><li class="no">Voice generation spec → Module 6.3</li><li class="no">Post scripts → Modules 7.1, 7.2</li></ul>
+<p>Module 6.1 · AI Image Generation System · Trending Elder · Version 2026</p>
+</section>
+    <p class="source-note">This page is generated from <a href="../docs/source/modules/6.1_AI_IMAGE_GENERATION_SYSTEM.pdf">6.1_AI_IMAGE_GENERATION_SYSTEM.pdf</a>. The PDF is the source of truth; if this page and the PDF differ, follow the PDF and report the difference.</p>
+    <nav class="prevnext" aria-label="Previous and next module"><a class="btn secondary" href="module-5-3.html">← 5.3 YouTube OS</a><a class="btn" href="module-6-2.html">6.2 Video Production Workflow →</a></nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <span><a href="../index.html">Trending Elder · Channel handoff</a> · Version 2026</span>
+  <span><a href="../downloads.html">Downloads</a> · <a href="../missing.html">What's missing</a> · Styled to IRA X LAB brand visuals</span>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
